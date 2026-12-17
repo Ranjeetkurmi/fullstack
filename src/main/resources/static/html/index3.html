@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<form action="/api/university/register" method="post">
+
+    <h2>Personal Details</h2>
+
+    First Name:
+    <input type="text" name="firstName" required>
+    <br><br>
+
+    Last Name:
+    <input type="text" name="lastName" required>
+    <br><br>
+
+    DOB:
+    <input type="date" name="dob" required>
+    <br><br>
+
+    Gender:
+    <input type="radio" name="gender" value="male"> Male
+    <input type="radio" name="gender" value="female"> Female
+    <input type="radio" name="gender" value="other"> Other
+
+    <br><br>
+
+    Email:
+    <input type="email" name="email" required>
+    <br><br>
+
+    Phone:
+    <input type="tel" name="phoneNo" required>
+    <br><br>
+
+    Address:
+    <textarea name="address"></textarea>
+
+    <br><br>
+
+    <button type="submit">Register</button>
+
+</form>
+</body>
+</html>
